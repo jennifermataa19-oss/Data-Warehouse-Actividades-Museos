@@ -1,3 +1,4 @@
+
 services:
   postgres_dw:
     image: postgres:18
@@ -11,6 +12,7 @@ services:
       - "5432:5432"
     volumes:
       - pgdata_18_museos:/var/lib/postgresql
-- ./b2026_07_22_actividades_multidisciplinarias_red_museos2dotrim26.csv:/datos/actividades.csv:ro
+      - ./b2026_07_22_actividades_multidisciplinarias_red_museos2dotrim26.csv:/datos/actividades.csv:ro
+
 volumes:
   pgdata_18_museos:
